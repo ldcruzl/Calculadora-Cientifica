@@ -115,6 +115,7 @@ double calcularDesviacion() {
 %left MULT DIV MOD
 %left POW
 %right FACT
+%right UMINUS
 
 %%
 
@@ -355,6 +356,9 @@ expr:
       }
 
 /* ========= NÚMEROS ========= */
+      | MENOS expr %prec UMINUS {
+            $$ = -$2;
+      }
 
       | NUM {
             $$ = $1;
