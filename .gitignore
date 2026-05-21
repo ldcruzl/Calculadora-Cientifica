@@ -1,0 +1,14 @@
+*.exe
+
+lex.yy.c
+parser.tab.c
+parser.tab.h
+
+*.o
+
+.vscode/
+
+*.tmp
+
+*.exe
+testMatrices.c
